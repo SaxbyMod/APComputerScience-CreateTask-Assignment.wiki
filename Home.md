@@ -1,6 +1,6 @@
 Welcome to the Wiki Page for the Book Displayer!
 
-Click (Installation)[https://github.com/SaxbyMod/APComputerScience-CreateTask-Assignment/wiki/How-To-Use] for how to Install the Application.
+Click [Installation](https://github.com/SaxbyMod/APComputerScience-CreateTask-Assignment/wiki/How-To-Use) for how to Install the Application.
 
 Click `How To Use` for how to use the Application.
 
